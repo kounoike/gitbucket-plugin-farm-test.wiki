@@ -1,10 +1,12 @@
 # GitBucket plugin list
 
+NR = Not released
+
 |name|standard|sbt-gb-plugin|License|In farm|
 |----|----|-----|-----|----|
 |[gist](https://github.com/gitbucket/gitbucket-gist-plugin)|X|1.2.0|None|X|
 |[pages](https://github.com/gitbucket/gitbucket-pages-plugin)|X|1.2.0|AL2.0(imcomplete?)|X|
-|[emoji](https://github.com/gitbucket/gitbucket-emoji-plugin)|X|1.2.0|None|X|
+|[emoji](https://github.com/gitbucket/gitbucket-emoji-plugin)|X|1.2.0 NR|None|X|
 |[notifications](https://github.com/gitbucket/gitbucket-notifications-plugin)|X|1.2.0|AL2.0|X|
 |[announce](https://github.com/gitbucket-plugins/gitbucket-announce-plugin)| |1.2.0|None|X|
 |[h2-backup](https://github.com/gitbucket-plugins/gitbucket-h2-backup-plugin)| |1.2.0|None|None|X|
