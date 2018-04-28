@@ -6,9 +6,9 @@
 |[pages](https://github.com/gitbucket/gitbucket-pages-plugin)|X|1.2.0|AL2.0(imcomplete?)|X|
 |[emoji](https://github.com/gitbucket/gitbucket-emoji-plugin)|X|1.2.0|None|X|
 |[notifications](https://github.com/gitbucket/gitbucket-notifications-plugin)|X|1.2.0|AL2.0|X|
-|[announce](https://github.com/gitbucket-plugins/gitbucket-announce-plugin)| |1.2.0|None| |
-|[h2-backup](https://github.com/gitbucket-plugins/gitbucket-h2-backup-plugin)| |1.2.0|None|None| |
-|[explorer](https://github.com/gitbucket-plugins/gitbucket-explorer-plugin)| |1.2.0|None| |
+|[announce](https://github.com/gitbucket-plugins/gitbucket-announce-plugin)| |1.2.0|None|X|
+|[h2-backup](https://github.com/gitbucket-plugins/gitbucket-h2-backup-plugin)| |1.2.0|None|None|X|
+|[explorer](https://github.com/gitbucket-plugins/gitbucket-explorer-plugin)| |1.2.0|None|X|
 |[fess](https://github.com/codelibs/gitbucket-fess-plugin)| |1.2.0|None| |
 |[ipynb](https://github.com/kounoike/gitbucket-ipynb-plugin)| |1.2.0|AL2.0| |
 |[html5media](https://github.com/kounoike/gitbucket-html5media-plugin)| |1.2.0|AL2.0| |
