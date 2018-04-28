@@ -12,7 +12,7 @@
 |[fess](https://github.com/codelibs/gitbucket-fess-plugin)| |1.2.0|None| |
 |[ipynb](https://github.com/kounoike/gitbucket-ipynb-plugin)| |1.2.0|AL2.0| |
 |[html5media](https://github.com/kounoike/gitbucket-html5media-plugin)| |1.2.0|AL2.0| |
-|[maven-repository](https://github.com/takezoe/gitbucket-maven-repository-plugin)| |1.2.0|None| |
+|[maven-repository](https://github.com/takezoe/gitbucket-maven-repository-plugin)| |1.2.0|None|X|
 |[h2console](https://github.com/takezoe/gitbucket-h2console-plugin)| |1.2.0|None| |
 |[ci](https://github.com/takezoe/gitbucket-ci-plugin)| |1.2.0|None|X|
 |[mirror](https://github.com/alexandremenif/gitbucket-mirror-plugin)| |1.2.0|MIT| |
