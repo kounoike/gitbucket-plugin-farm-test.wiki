@@ -1,6 +1,7 @@
 # GitBucket plugin list
 
 NR = Not released
+WD = Wrong dependency
 
 |name|standard|sbt-gb-plugin|License|In farm|
 |----|----|-----|-----|----|
@@ -9,7 +10,7 @@ NR = Not released
 |[emoji](https://github.com/gitbucket/gitbucket-emoji-plugin)|X|1.2.0 NR|None|X|
 |[notifications](https://github.com/gitbucket/gitbucket-notifications-plugin)|X|1.2.0|AL2.0|X|
 |[announce](https://github.com/gitbucket-plugins/gitbucket-announce-plugin)| |1.2.0|None|X|
-|[h2-backup](https://github.com/gitbucket-plugins/gitbucket-h2-backup-plugin)| |1.2.0|None|None|X|
+|[h2-backup](https://github.com/gitbucket-plugins/gitbucket-h2-backup-plugin)| |1.2.0WD|None|X|
 |[explorer](https://github.com/gitbucket-plugins/gitbucket-explorer-plugin)| |1.2.0|None|X|
 |[fess](https://github.com/codelibs/gitbucket-fess-plugin)| |1.2.0|None| |
 |[ipynb](https://github.com/kounoike/gitbucket-ipynb-plugin)| |1.2.0|AL2.0| |
